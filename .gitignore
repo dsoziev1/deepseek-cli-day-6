@@ -1,0 +1,11 @@
+# Секреты — никогда не коммитим реальный ключ
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Локальные настройки Claude Code
+.claude/
